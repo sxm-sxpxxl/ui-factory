@@ -1,0 +1,21 @@
+name: notify-site
+
+on:
+  push:
+    tags: ['**']
+
+permissions: {}
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Wake the site build
+        run: >-
+          curl --fail --silent --show-error -X POST
+          -H "Authorization: Bearer ${{ secrets.SITE_DISPATCH_TOKEN }}"
+          -H "Accept: application/vnd.github+json"
+          -H "X-GitHub-Api-Version: 2022-11-28"
+          -d '{"event_type":"package-tag"}'
+          https://api.github.com/repos/sxm-sxpxxl/sxm-sxpxxl.github.io/dispatches
