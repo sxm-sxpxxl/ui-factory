@@ -1,5 +1,5 @@
-[![Package Version](https://img.shields.io/badge/version-7.0.4-blue)](https://github.com/sxm-sxpxxl/ui-factory?tab=readme-ov-file#install)
-[![Unity Version](https://img.shields.io/badge/unity-2022.3%2B-coral)](https://unity.com/releases/editor/archive)
+[![Package Version](https://img.shields.io/badge/version-7.0.5-blue)](https://github.com/sxm-sxpxxl/ui-factory?tab=readme-ov-file#install)
+[![Unity Version](https://img.shields.io/badge/unity-6000.0%2B-coral)](https://unity.com/releases/editor/archive)
 [![License](https://img.shields.io/badge/license-MIT-green)](https://github.com/sxm-sxpxxl/ui-factory/blob/master/LICENSE.md)
 
 <p align="left">
@@ -74,7 +74,7 @@ A handle owns native vertex and index buffers, so dispose it when the element le
 
 ## Install
 
-Unity 2022.3 or newer, tested on Unity 6. Both dependencies come from the Unity registry: `com.unity.burst` 1.8.28, which sets that minimum, and `com.unity.mathematics` 1.2.1; the package's own code needs 2021.2, since the descriptions are C# 9 records.
+Unity 6.0 (6000.0.84f1) or newer. Both dependencies come from the Unity registry: `com.unity.burst` 1.8.28 and `com.unity.mathematics` 1.2.1.
 
 ### OpenUPM
 
@@ -96,7 +96,7 @@ Or add the scoped registry and the dependency to `Packages/manifest.json` yourse
     }
   ],
   "dependencies": {
-    "com.sxm-tools.ui-factory": "7.0.4"
+    "com.sxm-tools.ui-factory": "7.0.5"
   }
 }
 ```

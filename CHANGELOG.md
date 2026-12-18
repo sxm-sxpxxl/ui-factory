@@ -1,5 +1,10 @@
 # UI Factory
 
+## [7.0.5] - 2026-12-18
+
+### Breaking Changes
+- The minimum Unity version is 6000.0.84f1. Releases 4.0.0 to 7.0.4 declared 2022.3 but never compiled below Unity 2023.1, since they use a `NativeArrayUnsafeUtility` overload that 2023.1 introduced; a 2022.3 project stays on 3.x
+
 ## [7.0.4] - 2026-12-18
 
 ### Bug Fixes
