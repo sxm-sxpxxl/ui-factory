@@ -1,6 +1,6 @@
 {
   "name": "com.sxm-tools.ui-factory",
-  "version": "7.0.3",
+  "version": "7.0.4",
   "displayName": "UI Factory",
   "description": "Mesh builder for custom UI Toolkit controls: describe a line, a point marker, a series of points or a whole graph, and the factory builds and caches the mesh for generateVisualContent. Geometry is Burst-compiled.",
   "unity": "2022.3",
@@ -20,7 +20,8 @@
     "series"
   ],
   "dependencies": {
-    "com.unity.burst": "1.8.28"
+    "com.unity.burst": "1.8.28",
+    "com.unity.mathematics": "1.2.1"
   },
   "author": {
     "name": "SXM Tools",
