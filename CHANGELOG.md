@@ -1,5 +1,10 @@
 # UI Factory
 
+## [7.0.7] - 2026-12-18
+
+### Bug Fixes
+- Declares nothing in a `Unity` namespace: 7.0.6 defined its own `NoAutoStaticsCleanupAttribute` there for Unity versions before 6.5, which the Asset Store does not allow; the attribute is now applied on 6.5 and newer only, where Unity provides it
+
 ## [7.0.6] - 2026-12-18
 
 ### Bug Fixes
