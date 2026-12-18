@@ -1,5 +1,10 @@
 # UI Factory
 
+## [7.0.6] - 2026-12-18
+
+### Bug Fixes
+- Raises no static-analyzer warning on Unity 6.7: `UIFactoryManager` is marked `[NoAutoStaticsCleanup]`, which keeps its builder pools as they are today, since resetting them on entering Play mode would leak their native buffers
+
 ## [7.0.5] - 2026-12-18
 
 ### Breaking Changes
