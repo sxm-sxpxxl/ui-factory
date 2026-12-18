@@ -3,12 +3,13 @@ using System.Collections.Generic;
 using JetBrains.Annotations;
 using SxmTools.UIFactory.Components;
 using Unity.Collections;
-using Unity.Scripting.LifecycleManagement;
 using UnityEngine.UIElements;
 
 namespace SxmTools.UIFactory
 {
-    [NoAutoStaticsCleanup]
+#if UNITY_6000_5_OR_NEWER
+    [global::Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
+#endif
     public static class UIFactoryManager
     {
         private static readonly Dictionary<Type, MeshBuilderPool> Pools = new();
