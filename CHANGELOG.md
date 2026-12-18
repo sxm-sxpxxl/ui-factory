@@ -1,5 +1,10 @@
 # UI Factory
 
+## [7.0.4] - 2026-12-18
+
+### Bug Fixes
+- The manifest declares `com.unity.mathematics` 1.2.1. The package's code uses it directly but relied on Burst to bring it in; the version is the one Burst already requires, so no project resolves anything new
+
 ## [7.0.3] - 2026-11-01
 
 ### Internal
